@@ -30,6 +30,8 @@
 
 ## 下一步
 
+- [用 Plus 登录并完成第一个任务](codex-first-task.md)
+- [升级 Pro 前，先算清当日应付和续费日](codex-upgrade.md)
 - [Plus 额度够不够？记 7 天再决定](limit-diary.md)
 - [订阅收据、发票和抬头更正](receipts.md)
 - [ChatGPT 会员首月手册首页](../README.md)

@@ -34,6 +34,7 @@
 
 ## 下一步
 
+- [还没到续费日就收到银行通知，怎样对账？](early-renewal.md)
 - [两条扣款提醒就是重复订阅吗？](two-charges.md)
 - [iPhone 上开的 Plus，换安卓或电脑还要付吗？](device-switch.md)
 - [ChatGPT 会员首月手册首页](../README.md)
